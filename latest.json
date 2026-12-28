@@ -1,22 +1,25 @@
 {
  "soundstitch": {
-  "version": "0.0.1",
-  "name": "Setup test",
-  "words": "",
-  "files": {}
- },
- "presets": [
-  {
-   "id": "setup-test",
-   "name": "Setup test",
-   "count": 0,
-   "needs": "99.0.0",
-   "inside": "",
-   "file": {
-    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/sound-stitch-v0.0.1/setup-test.zip",
-    "sha256": "be33bf0b24c615215438aab77fb03589cdb90d2e822b4e8e05668d6c8611ea4a",
-    "size": 168
+  "version": "17.0.0",
+  "name": "Sound Stitch V17",
+  "words": "Moving pictures, preset folders",
+  "files": {
+   "mac-arm": {
+    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/sound-stitch-v17.0.0/Sound-Stitch-V17-macOS-AppleSilicon.pkg",
+    "sha256": "3c9bc7ca3b1c05739a399e5bb0541d1aafde37f36d287b41d01340fd4df8490a",
+    "size": 12839509
+   },
+   "mac-both": {
+    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/sound-stitch-v17.0.0/Sound-Stitch-V17-macOS-Intel-and-AppleSilicon.pkg",
+    "sha256": "58bf208e9e60060d12b66711f0abf4b3594cc34f4e4a98bab8fd4fa77f6620e5",
+    "size": 26795639
+   },
+   "windows": {
+    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/sound-stitch-v17.0.0/Sound-Stitch-V17-Windows-x64-Setup.exe",
+    "sha256": "97333ff68cee7c2c0f61d1b4c4978e11da6a88d372b878154d87cfc41eec973e",
+    "size": 6633120
    }
   }
- ]
+ },
+ "presets": []
 }
