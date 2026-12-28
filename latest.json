@@ -1,0 +1,22 @@
+{
+ "soundstitch": {
+  "version": "0.0.1",
+  "name": "Setup test",
+  "words": "",
+  "files": {}
+ },
+ "presets": [
+  {
+   "id": "setup-test",
+   "name": "Setup test",
+   "count": 0,
+   "needs": "99.0.0",
+   "inside": "",
+   "file": {
+    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/sound-stitch-v0.0.1/setup-test.zip",
+    "sha256": "be33bf0b24c615215438aab77fb03589cdb90d2e822b4e8e05668d6c8611ea4a",
+    "size": 168
+   }
+  }
+ ]
+}
