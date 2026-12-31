@@ -1,0 +1,15 @@
+{
+ "triad": {
+  "version": "0.32.0",
+  "name": "Triad v32",
+  "words": "Pitch in the Delay, new bands",
+  "files": {
+   "mac-arm": {
+    "url": "https://github.com/SSORTTTTTT/triad-downloads/releases/download/v0.32.0/Triad-v32-0.32.0-macOS-AppleSilicon.pkg",
+    "sha256": "b80ad829b66b347ae33e48b2f8f1bdbcccbe1d4531bf58e3e6a9543214c29ff9",
+    "size": 29038721
+   }
+  }
+ },
+ "presets": []
+}
